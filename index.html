@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#071a38">
+  <meta name="description" content="CyberSaathi helps people recognize common digital fraud and practice safer online habits.">
+  <title>CyberSaathi | Digital Safety</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pro.css">
+  <link rel="stylesheet" href="assets/css/intro.css">
+</head>
+<body>
+  <section id="introScreen" class="intro-screen" aria-label="CyberSaathi awareness introduction">
+    <video id="introVideo" class="intro-video" autoplay playsinline webkit-playsinline preload="auto">
+      <source src="assets/videos/cybersaathi-intro.mp4" type="video/mp4">
+      Your device does not support video playback.
+    </video>
+    <div class="intro-shade" aria-hidden="true"></div>
+    <div class="intro-topline">
+      <span class="intro-brand-mark">✦</span>
+      <span class="intro-brand-name">CyberSaathi</span>
+      <div class="intro-controls">
+        <button id="skipIntro" class="intro-control intro-skip" type="button" hidden>Skip intro →</button>
+      </div>
+    </div>
+    <button id="introPlay" class="intro-play" type="button" hidden>▶ Tap to play video</button>
+    <p id="introStatus" class="intro-status" aria-live="polite" hidden>Video playback needs a tap on this device.</p>
+    <div class="intro-bottomline"><span>PAUSE · CHECK · STAY SAFE</span><span>CYBER AWARENESS FILM</span></div>
+  </section>
+
+
+  <header class="topbar">
+    <button class="menu-button" id="menuButton" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navDrawer"><span></span><span></span><span></span></button>
+    <button class="brand" type="button" data-go="home" aria-label="CyberSaathi home">
+      <span class="brand-mark">✦</span><span class="brand-name">Cyber<span>Saathi</span><small>YOUR DIGITAL SAFETY COMPANION</small></span>
+    </button>
+    <div class="header-status"><span class="status-dot"></span> Safety first</div>
+  </header>
+
+  <aside class="nav-drawer" id="navDrawer" hidden aria-label="App navigation">
+    <div class="drawer-head"><div><small>CYBERSAATHI MENU</small><strong>Where would you like to go?</strong></div><button id="drawerClose" class="drawer-close" type="button" aria-label="Close menu">×</button></div>
+    <button class="drawer-link active" data-go="home" aria-current="page"><span>⌂</span> Home</button>
+    <button class="drawer-link" data-go="check"><span>⌕</span> Safety Check</button>
+    <button class="drawer-link" data-go="scams"><span>⚠</span> Scam Alerts</button>
+    <button class="drawer-link" data-go="habits"><span>✓</span> Safety Habits</button>
+    <button class="drawer-link" data-go="learn"><span>▶</span> Learn</button>
+    <button class="drawer-link" data-go="help"><span>☎</span> Get Help</button>
+    <p class="drawer-foot">Pause · Check · Stay safe</p>
+  </aside>
+  <div class="drawer-scrim" id="drawerScrim" hidden></div>
+
+  <main class="app-shell">
+    <div class="page-topline"><span class="crumb">CYBERSAATHI / <strong id="pageHeading">Home</strong></span><span class="live-pill"><i></i> Awareness &amp; prevention</span></div>
+
+    <!-- HOME: opens directly; no intro/splash screen. -->
+    <section class="app-page page-active" data-page="home">
+      <section class="hero-card">
+        <div class="hero-glow glow-a"></div><div class="hero-glow glow-b"></div>
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> SIMPLE DIGITAL SAFETY FOR EVERYONE</div>
+          <h1>Pause. Check.<br><span>Stay protected.</span></h1>
+          <p>Learn to spot online fraud, check suspicious links and payment requests, and know what to do when something feels wrong.</p>
+          <div class="hero-buttons"><button class="btn btn-primary" data-go="check">Start a safety check <span>→</span></button><button class="btn btn-ghost" id="homeWatchTutorial" data-go="learn">Watch the tutorial <span>▶</span></button></div>
+          <div class="trust-note"><span>✓</span> Designed with simple steps for families, students and senior citizens.</div>
+        </div>
+        <div class="hero-visual" aria-hidden="true"><div class="orbit orbit-1"></div><div class="orbit orbit-2"></div><div class="shield-glow"><div class="shield-shape"><span>✓</span></div></div><div class="float-label label-top">SECURITY AWARENESS</div><div class="float-label label-bottom"><i></i> THINK BEFORE YOU TAP</div><span class="spark spark-1">✦</span><span class="spark spark-2">✧</span></div>
+      </section>
+
+      <section class="quick-section">
+        <div class="section-title-row"><div><div class="eyebrow dark">YOUR SAFETY TOOLKIT</div><h2>What would you like to do?</h2></div><span class="section-hint">Choose a button to open</span></div>
+        <div class="action-grid">
+          <button class="action-card action-main" data-go="check"><span class="action-icon">⌕</span><strong>Safety Check</strong><small>Check links, UPI/QR, messages and image clues.</small><span class="action-arrow">Open tool →</span></button>
+          <button class="action-card" data-go="scams"><span class="action-icon orange">⚠</span><strong>Scam Alerts</strong><small>Learn the signs of common digital fraud.</small><span class="action-arrow">Explore →</span></button>
+          <button class="action-card" data-go="habits"><span class="action-icon green">✓</span><strong>Safety Habits</strong><small>Simple actions that protect your accounts.</small><span class="action-arrow">View tips →</span></button>
+          <button class="action-card" data-go="learn"><span class="action-icon violet">▶</span><strong>Learn</strong><small>Watch the app tutorial in English or Kannada.</small><span class="action-arrow">Watch video →</span></button>
+          <button class="action-card" data-go="help"><span class="action-icon pink">☎</span><strong>Get Help</strong><small>Find the official Indian cyber-fraud reporting options.</small><span class="action-arrow">Get help →</span></button>
+        </div>
+      </section>
+
+      <section class="home-reminder"><div class="reminder-icon">!</div><div><strong>Remember: you do not need to rush.</strong><p>Never share your OTP, password or UPI PIN with someone who contacts you unexpectedly.</p></div><button class="text-button" data-go="habits">More safety tips →</button></section>
+
+      <section class="preview-card">
+        <div class="preview-copy"><span class="eyebrow">CYBERSAATHI · FAMILY PROTECTION</span><h2>Protect your family. Stay cyber safe.</h2><p>Build safer digital habits together. Learn to pause, verify suspicious requests and protect the people who matter.</p><button class="btn btn-secondary" data-go="habits">Explore safety habits ↗</button></div>
+        <img src="assets/images/family-protection.webp" alt="Indian family learning how to stay safe online together." class="preview-image">
+      </section>
+    </section>
+
+    <!-- SAFETY CHECK -->
+    <section class="app-page" data-page="check" hidden>
+      <div class="page-intro"><div class="eyebrow dark">CHECK BEFORE YOU TRUST</div><h1>Quick Safety Check</h1><p>Choose what you want to check. The app looks for common warning signs directly on your device.</p></div>
+      <div class="scanner-card">
+        <div class="scanner-tabs" role="tablist" aria-label="Safety check type">
+          <button type="button" class="scanner-tab active" role="tab" aria-selected="true" aria-controls="panel-url" id="tab-url" data-tab="url">Website URL</button>
+          <button type="button" class="scanner-tab" role="tab" aria-selected="false" aria-controls="panel-upi" id="tab-upi" data-tab="upi">UPI &amp; QR</button>
+          <button type="button" class="scanner-tab" role="tab" aria-selected="false" aria-controls="panel-msg" id="tab-msg" data-tab="msg">SMS / WhatsApp</button>
+          <button type="button" class="scanner-tab" role="tab" aria-selected="false" aria-controls="panel-img" id="tab-img" data-tab="img">Image clues</button>
+        </div>
+        <div id="panel-url" class="scanner-panel" role="tabpanel" aria-labelledby="tab-url">
+          <div class="panel-heading"><span class="panel-icon">↗</span><div><strong>Check a website link</strong><small>Paste a link before opening it.</small></div></div>
+          <form id="urlForm" class="scanner-form"><input type="text" id="urlInput" class="scanner-input" placeholder="https://example.com/login" autocomplete="off" spellcheck="false" required><button type="submit" class="btn btn-primary">Analyze URL →</button></form>
+          <div id="urlResultBox" class="scanner-result" hidden aria-live="polite"></div>
+        </div>
+        <div id="panel-upi" class="scanner-panel" role="tabpanel" aria-labelledby="tab-upi" hidden>
+          <div class="panel-heading"><span class="panel-icon">₹</span><div><strong>Check a UPI request or QR code</strong><small>Paste UPI text or upload a QR image.</small></div></div>
+          <form id="upiForm" class="scanner-form"><input type="text" id="upiInput" class="scanner-input" placeholder="name@bank or upi://pay?..." autocomplete="off" spellcheck="false"><button type="submit" class="btn btn-primary" id="upiAnalyzeBtn">Check UPI / QR →</button></form>
+          <div class="qr-upload-row"><label for="qrFileInput" class="qr-dropzone" id="qrDropzone"><input type="file" id="qrFileInput" accept="image/*" class="sr-only"><span class="qr-drop-icon">▦</span><span><strong>Upload a QR code image</strong><small id="qrStatusText">PNG, JPG or WEBP</small></span></label></div>
+          <div id="upiResultBox" class="scanner-result" hidden aria-live="polite"></div>
+        </div>
+        <div id="panel-msg" class="scanner-panel" role="tabpanel" aria-labelledby="tab-msg" hidden>
+          <div class="panel-heading"><span class="panel-icon">✉</span><div><strong>Check a suspicious message</strong><small>Paste an SMS, WhatsApp or email message.</small></div></div>
+          <form id="msgForm" class="msg-form"><textarea id="msgInput" class="scanner-input scanner-textarea" rows="5" placeholder="Paste the suspicious message here..."></textarea><button type="submit" class="btn btn-primary" id="msgAnalyzeBtn">Check message →</button></form>
+          <div id="msgResultBox" class="scanner-result" hidden aria-live="polite"></div>
+        </div>
+        <div id="panel-img" class="scanner-panel" role="tabpanel" aria-labelledby="tab-img" hidden>
+          <div class="panel-heading"><span class="panel-icon">✦</span><div><strong>Inspect image metadata</strong><small>Look for content-credential, generator or camera metadata.</small></div></div>
+          <div class="qr-upload-row"><label for="aiImageInput" class="qr-dropzone" id="aiImageDropzone"><input type="file" id="aiImageInput" accept="image/png,image/jpeg,image/webp" class="sr-only"><span class="qr-drop-icon">▧</span><span><strong>Choose an image to inspect</strong><small id="aiImageStatus">PNG, JPG or WEBP</small></span></label></div>
+          <p class="small-note">Important: image metadata is only a clue. Missing metadata does not prove an image is real, and this tool is not a definitive AI-image detector.</p>
+          <div id="imgResultBox" class="scanner-result" hidden aria-live="polite"></div>
+        </div>
+      </div>
+      <p class="method-note"><span>ⓘ</span> These are quick, rule-based risk indicators, not a trained machine-learning verdict. A low score cannot guarantee that a link or message is safe.</p>
+    </section>
+
+    <!-- SCAMS -->
+    <section class="app-page" data-page="scams" hidden>
+      <div class="page-intro"><div class="eyebrow dark">KNOW THE WARNING SIGNS</div><h1>Scams to watch out for</h1><p>Fraudsters often use urgency, fear or attractive offers. Learn the common tricks before they reach you.</p></div>
+      <div class="scam-grid">
+        <article class="scam-card"><img class="scam-photo" src="assets/images/phishing-links.webp" alt="Family checking a suspicious phishing message"><div class="scam-icon pink">✉</div><span class="tag">MESSAGES &amp; EMAIL</span><h3>Phishing links</h3><p>Fake messages pretend to come from banks, delivery companies or trusted services to steal passwords and banking details.</p><button class="learn-btn" data-scam="phishing">Spot the signs <span>↗</span></button></article>
+        <article class="scam-card"><img class="scam-photo" src="assets/images/upi-qr-fraud.webp" alt="Shopkeeper warning about a fraudulent QR payment"><div class="scam-icon blue">₹</div><span class="tag">DIGITAL PAYMENTS</span><h3>UPI &amp; QR fraud</h3><p>A scammer may ask you to scan a QR code or enter your UPI PIN to “receive” money. A PIN authorizes a payment.</p><button class="learn-btn" data-scam="upi">Spot the signs <span>↗</span></button></article>
+        <article class="scam-card"><img class="scam-photo" src="assets/images/remote-access-scam.webp" alt="Parent helping a child avoid a remote access scam"><div class="scam-icon orange">☎</div><span class="tag">CALLS &amp; IMPOSTERS</span><h3>Remote access scams</h3><p>A caller may ask you to install a screen-sharing or remote-access app, then try to control your device or view private information.</p><button class="learn-btn" data-scam="support">Spot the signs <span>↗</span></button></article>
+        <article class="scam-card"><div class="scam-icon violet">✦</div><span class="tag">OFFERS &amp; OPPORTUNITIES</span><h3>Fake jobs &amp; prizes</h3><p>Unexpected rewards or jobs asking for advance fees or personal information can be traps.</p><button class="learn-btn" data-scam="offers">Spot the signs <span>↗</span></button></article>
+      </div>
+      <div class="scam-bottom-tip"><strong>One rule to remember</strong><p>Stop when someone pressures you. Verify through an official app or number that you find independently.</p></div>
+    </section>
+
+    <!-- HABITS -->
+    <section class="app-page" data-page="habits" hidden>
+      <div class="page-intro"><div class="eyebrow dark">SMALL HABITS, STRONGER SECURITY</div><h1>Your safety checklist</h1><p>A few simple habits can make it much harder for scammers to trick you.</p></div>
+      <div class="habits-layout"><div class="checklist-card">
+        <div class="habit-row"><span>01</span><div><strong>Keep OTPs and PINs private</strong><p>Real bank staff will not ask you to share them.</p></div><b>✓</b></div>
+        <div class="habit-row"><span>02</span><div><strong>Verify the person and the link</strong><p>Use an official app or website you open yourself.</p></div><b>✓</b></div>
+        <div class="habit-row"><span>03</span><div><strong>Turn on two-factor authentication</strong><p>Add an extra layer of protection to important accounts.</p></div><b>✓</b></div>
+        <div class="habit-row"><span>04</span><div><strong>Pause when someone creates urgency</strong><p>Call a trusted person before acting on a frightening request.</p></div><b>✓</b></div>
+        <div class="habit-row"><span>05</span><div><strong>Check the recipient before paying</strong><p>Read the name and amount shown in your UPI app before authorizing payment.</p></div><b>✓</b></div>
+      </div><aside class="remember-card"><div class="remember-icon">!</div><span class="eyebrow">REMEMBER THIS</span><h2>You don't need to rush.</h2><p>A genuine service will let you verify a request. Stop, check through an official channel, and ask someone you trust if you're unsure.</p><img class="section-photo" src="assets/images/otp-banking-safety.webp" alt="Never share OTPs or banking PINs with callers"><div class="remember-sign">✦ CyberSaathi safety reminder</div></aside></div>
+    </section>
+
+    <!-- LEARN -->
+    <section class="app-page" data-page="learn" hidden>
+      <div class="page-intro"><div class="eyebrow dark">LEARN HOW TO USE THE APP</div><h1>CyberSaathi tutorial</h1><p>Watch the English walkthrough below. A Kannada voice-over version will be added later.</p></div>
+      <div class="tutorial-card"><div class="tutorial-head"><div><span class="video-kicker">STEP-BY-STEP VIDEO</span><h2>Learn the safety tools</h2><p>Follow the walkthrough to check links, UPI requests, messages and image clues.</p></div><div class="language-switch" role="group" aria-label="Tutorial language"><button class="active" type="button" data-tutorial-lang="en" aria-pressed="true">English</button><span class="language-coming-soon">ಕನ್ನಡ · Coming soon</span></div></div><video id="tutorialVideo" class="tutorial-video" controls playsinline preload="metadata" poster="assets/images/tutorial-en-poster.jpg"><source id="tutorialSource" src="assets/videos/tutorial-en.mp4" type="video/mp4">Your device does not support video playback.</video><div class="video-caption"><span class="video-play-mark">▶</span><span>English app walkthrough</span></div></div>
+      <div class="learn-tip-grid"><div><strong>Keep personal details private</strong><p>Do not share passwords, OTPs, or UPI PINs.</p></div><div><strong>Use checks as clues</strong><p>Always verify important requests through official channels.</p></div></div>
+    </section>
+
+    <!-- HELP -->
+    <section class="app-page" data-page="help" hidden>
+      <div class="page-intro"><div class="eyebrow dark">IF SOMETHING FEELS WRONG</div><h1>Act quickly. Get trusted help.</h1><p>If you think you've been scammed, don't panic or hide it. Quick action may help limit further harm.</p></div>
+      <div class="help-layout"><div class="help-steps-card"><div class="help-step"><span>01</span><div><strong>Contact your bank or payment provider</strong><p>Use contact details from its official app or website.</p></div></div><div class="help-step"><span>02</span><div><strong>Save the evidence</strong><p>Keep messages, transaction references, phone numbers and screenshots.</p></div></div><div class="help-step"><span>03</span><div><strong>Report cyber financial fraud quickly</strong><p>In India, call 1930 and report through the official portal.</p></div></div><a class="btn btn-primary" href="https://www.cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">Open official cybercrime portal ↗</a></div><aside class="helpline-card"><img class="section-photo report-photo" src="assets/images/report-cyber-fraud.webp" alt="Family reporting a cyber fraud incident"><span class="helpline-icon">☎</span><small>INDIA · CYBER FINANCIAL FRAUD</small><strong>1930</strong><span>National helpline</span><hr><p>Use official channels. Never pay someone who promises to recover your money for a fee.</p></aside></div>
+    </section>
+  </main>
+
+  <footer class="app-footer"><div class="footer-brand"><span class="brand-mark">✦</span><strong>CyberSaathi</strong></div><p class="community-label">Community Project</p><p class="footer-note">For awareness and education. Safety checks show indicators and do not guarantee that content is safe.</p></footer>
+
+  <dialog id="scamDialog" class="scam-dialog"><button class="dialog-close" id="closeDialog" aria-label="Close">×</button><p class="eyebrow dark">SCAM SPOTLIGHT</p><h2 id="dialogTitle">Phishing links</h2><p id="dialogBody"></p><h3>What to do</h3><ul id="dialogTips"></ul><button id="dialogDone" class="btn btn-primary">Got it</button></dialog>
+  <dialog id="tutorialPrompt" class="tutorial-prompt" aria-labelledby="tutorialPromptTitle">
+    <div class="prompt-mark">✦</div><p class="eyebrow dark">WELCOME TO CYBERSAATHI</p>
+    <h2 id="tutorialPromptTitle">Would you like a quick app tour?</h2>
+    <p>Watch the short English tutorial to learn how to use CyberSaathi's safety tools.</p>
+    <div class="prompt-actions"><button id="promptWatchTutorial" class="btn btn-primary" type="button">Watch tutorial ▶</button><button id="promptSkipTutorial" class="btn btn-secondary" type="button">Skip for now</button></div>
+  </dialog>
+  <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
+  <script src="assets/js/intro.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/pro.js"></script>
+  <script src="assets/js/tutorial-prompt.js"></script>
+  <script>
+    document.getElementById('drawerScrim').addEventListener('click', () => { document.getElementById('navDrawer').hidden = true; document.getElementById('menuButton').setAttribute('aria-expanded','false'); });
+  </script>
+</body>
+</html>

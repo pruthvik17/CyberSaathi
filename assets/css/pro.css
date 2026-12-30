@@ -1,0 +1,24 @@
+.menu-button,.nav-drawer,.drawer-scrim,.page-topline{display:none!important}
+body{padding-bottom:calc(86px + env(safe-area-inset-bottom,0px))}
+.bnav{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px));z-index:50;display:grid;grid-template-columns:repeat(6,1fr);background:#071a38;border-radius:22px;padding:6px;box-shadow:0 12px 30px #071a3855}
+.bnav button{border:0;background:none;color:#9fb6d3;font-size:10px;padding:6px 0;border-radius:16px;transition:.3s cubic-bezier(.3,1.6,.5,1)}
+.bnav b{display:block;font-size:20px}
+.bnav .on{background:linear-gradient(135deg,#1478da,#43c5f4);color:#fff;transform:translateY(-8px)}
+.page-active>*{animation:rise .55s both cubic-bezier(.2,.8,.2,1)}
+.page-active>:nth-child(2){animation-delay:.1s}.page-active>:nth-child(3){animation-delay:.2s}.page-active>:nth-child(n+4){animation-delay:.3s}
+@keyframes rise{from{opacity:0;transform:translateY(28px) scale(.97)}}
+.hero-glow{animation:drift 6s ease-in-out infinite alternate}.glow-b{animation-delay:-3s}
+@keyframes drift{to{transform:translate(30px,-24px) scale(1.25)}}
+.btn-primary{animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #43c5f4aa}70%,100%{box-shadow:0 0 0 14px #43c5f400}}
+button:active{scale:.95}
+.story{background:linear-gradient(160deg,#071a38,#12457e);color:#fff;border-radius:18px;padding:18px;min-height:340px;text-align:center;overflow:hidden}
+.story-bar{display:flex;gap:5px}.story-bar i{flex:1;height:4px;background:#fff3;border-radius:4px;overflow:hidden}
+.story-bar i.done{background:#43c5f4}.story-bar i.now:after{content:"";display:block;height:100%;background:#43c5f4;animation:fill 5s linear forwards}
+@keyframes fill{from{width:0}}
+.story-icon{font-size:80px;margin:38px 0 12px;animation:pop .8s cubic-bezier(.3,1.8,.5,1),float 2s .8s ease-in-out infinite alternate}
+@keyframes pop{from{transform:scale(0) rotate(-40deg)}}@keyframes float{to{translate:0 -12px}}
+.story h3,.story p{animation:rise .6s .2s both}.story p{animation-delay:.4s;min-height:66px}
+.story .ctl button{background:#fff2;color:#fff;border:0;border-radius:12px;padding:10px 18px;margin:4px}
+.paused *,.paused *:after{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){.page-active>*,.hero-glow,.btn-primary,.story-icon{animation:none}}
